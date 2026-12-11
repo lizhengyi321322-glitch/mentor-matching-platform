@@ -1,0 +1,51 @@
+const {chromium} = require('playwright');
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+
+(async () => {
+  fs.mkdirSync('test-results',{recursive:true});
+  const browser = await chromium.launch({channel:'msedge',headless:true});
+  const context = await browser.newContext({viewport:{width:1440,height:1000}});
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror',e=>errors.push(e.message));
+  const base=process.env.BASE_URL || 'http://127.0.0.1:3000';
+  await page.goto(base);
+  await page.screenshot({path:'test-results/home-desktop.png',fullPage:true});
+  assert.equal(await page.locator('.prof-card').count(),9);
+  await page.getByRole('textbox',{name:'搜索导师'}).fill('陈明远');
+  await page.getByRole('button',{name:'搜索',exact:true}).click();
+  assert.equal(await page.locator('.prof-card').count(),1);
+  await page.getByRole('link',{name:'查看主页'}).click();
+  await page.screenshot({path:'test-results/detail-desktop.png',fullPage:true});
+  await page.goto(base+'/accounts/login/');
+  await page.screenshot({path:'test-results/login-desktop.png',fullPage:true});
+  await page.locator('form[action="/accounts/demo-login/"]').filter({has:page.locator('input[value="17"]')}).getByRole('button').click();
+  await page.waitForURL('**/student/applications/');
+  assert.equal(await page.locator('article.panel').count(),3);
+  await page.goto(base+'/student/profile/');
+  await page.locator('#goal').fill('希望在计算机视觉方向开展基础研究，先复现经典工作。');
+  await page.getByRole('button',{name:'保存我的简历'}).click();
+  await page.reload();
+  assert.match(await page.locator('#goal').inputValue(),/复现经典/);
+  await page.goto(base+'/accounts/login/');
+  await page.locator('form[action="/accounts/demo-login/"]').filter({has:page.locator('input[value="2"]')}).getByRole('button').click();
+  await page.waitForURL('**/teacher/');
+  await page.screenshot({path:'test-results/teacher-desktop.png',fullPage:true});
+  await page.goto(base+'/accounts/login/');
+  await page.locator('form[action="/accounts/demo-login/"]').filter({has:page.locator('input[value="1"]')}).getByRole('button').click();
+  await page.waitForURL('**/manage/');
+  await page.screenshot({path:'test-results/admin-desktop.png',fullPage:true});
+  await context.close();
+  const mobile = await browser.newContext({viewport:{width:390,height:844},isMobile:true,deviceScaleFactor:1});
+  const mp=await mobile.newPage();
+  for(const [path,file] of [['/','home-mobile'],['/mentors/1/','detail-mobile'],['/accounts/login/','login-mobile']]) {
+    await mp.goto(base+path);
+    const sizes=await mp.evaluate(()=>({page:document.documentElement.scrollWidth,screen:innerWidth}));
+    assert.ok(sizes.page<=sizes.screen+1,`${path} horizontal overflow: ${JSON.stringify(sizes)}`);
+    await mp.screenshot({path:`test-results/${file}.png`,fullPage:true});
+  }
+  assert.deepEqual(errors,[]);
+  await browser.close();
+  console.log('Browser checks passed: search, details, demo roles, persistent profile, desktop and mobile.');
+})().catch(e=>{console.error(e);process.exit(1);});

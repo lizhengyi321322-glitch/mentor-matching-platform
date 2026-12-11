@@ -1,0 +1,16 @@
+{
+  "/": {
+    "status": 200,
+    "url": "https://yanlu-f3cfe4bced29.loca.lt/"
+  },
+  "/mentors/1/": {
+    "status": 200,
+    "url": "https://yanlu-f3cfe4bced29.loca.lt/mentors/1/"
+  },
+  "/accounts/login/": {
+    "status": 200,
+    "url": "https://yanlu-f3cfe4bced29.loca.lt/accounts/login/"
+  },
+  "browser_verification": "passed",
+  "local_tests": 29
+}

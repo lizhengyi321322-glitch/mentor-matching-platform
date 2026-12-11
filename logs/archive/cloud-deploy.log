@@ -1,0 +1,4 @@
+已生成 .env 和 instance/deployment-access.txt（未在终端输出口令）。
+Cloud deployment created in C:\ProgramData\YanluDemo
+Access codes are stored privately in instance\deployment-access.txt.
+The temporary URL is written to instance\public-url.txt after relay connection.

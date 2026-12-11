@@ -1,0 +1,396 @@
+[
+  {
+    "id": 9,
+    "name": "许知微",
+    "title": "教授",
+    "department": "电子信息学院",
+    "lab": "",
+    "tags": [
+      "自然语言处理",
+      "大模型"
+    ],
+    "color": "#DBEAFE",
+    "claim": "已认领",
+    "bio": "往届试点导师档案（归档只读）。",
+    "quota": 2,
+    "remaining": 2,
+    "topics": [],
+    "publications": [],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "不限",
+      "先修课": "不限",
+      "每周投入": "≥ 8 小时"
+    },
+    "alumni": "暂未录入。",
+    "size": "0",
+    "archived": true
+  },
+  {
+    "id": 8,
+    "name": "顾清和",
+    "title": "教授",
+    "department": "计算机学院",
+    "lab": "",
+    "tags": [
+      "计算机视觉",
+      "深度学习"
+    ],
+    "color": "#DBEAFE",
+    "claim": "已认领",
+    "bio": "往届试点导师档案（归档只读）。",
+    "quota": 2,
+    "remaining": 2,
+    "topics": [],
+    "publications": [],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "不限",
+      "先修课": "不限",
+      "每周投入": "≥ 8 小时"
+    },
+    "alumni": "暂未录入。",
+    "size": "0",
+    "archived": true
+  },
+  {
+    "id": 7,
+    "name": "周慕白",
+    "title": "副教授",
+    "department": "计算机学院",
+    "lab": "数据智能实验室",
+    "tags": [
+      "强化学习",
+      "数据挖掘",
+      "人工智能"
+    ],
+    "color": "#E8F1FD",
+    "claim": "待认领",
+    "bio": "关注决策智能与数据挖掘，课题偏理论但提供充分的入门引导，欢迎数学基础扎实的同学。",
+    "quota": 2,
+    "remaining": 2,
+    "topics": [
+      {
+        "title": "离线强化学习的策略约束",
+        "description": "分布偏移下的保守策略优化。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2025",
+        "title": "Conservative Offline RL Revisited",
+        "venue": "NeurIPS",
+        "note": "CCF-A"
+      }
+    ],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "计算机科学与技术,数学,统计学",
+      "先修课": "线性代数 概率论 最优化方法",
+      "每周投入": "≥ 10 小时"
+    },
+    "alumni": "近三年毕业 4 人：2 人读博，2 人进入算法岗",
+    "size": "5",
+    "archived": false
+  },
+  {
+    "id": 6,
+    "name": "孙雅静",
+    "title": "教授",
+    "department": "电子信息学院",
+    "lab": "信号处理研究所",
+    "tags": [
+      "信号处理",
+      "雷达技术",
+      "人工智能"
+    ],
+    "color": "#DCF3EA",
+    "claim": "待认领",
+    "bio": "长期从事雷达信号处理与目标识别研究，成果应用于多个国防与民用项目，课题组有完善的实验平台与保密合规流程。",
+    "quota": 1,
+    "remaining": 1,
+    "topics": [
+      {
+        "title": "阵列信号 DOA 估计",
+        "description": "稀疏阵列下的高精度测向。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2025",
+        "title": "Sparse Array DOA Estimation",
+        "venue": "IEEE TSP",
+        "note": "一区"
+      },
+      {
+        "year": "2024",
+        "title": "Radar Target Recognition under Noise",
+        "venue": "IEEE TAES",
+        "note": "一作"
+      }
+    ],
+    "requirements": {
+      "年级": "大三及以上",
+      "专业": "电子信息工程,通信工程",
+      "先修课": "信号与系统 数字信号处理 概率论",
+      "每周投入": "≥ 12 小时"
+    },
+    "alumni": "近三年毕业 8 人：4 人进入科研院所，3 人继续读博，1 人进入通信企业",
+    "size": "10",
+    "archived": false
+  },
+  {
+    "id": 5,
+    "name": "刘子涵",
+    "title": "讲师",
+    "department": "计算机学院",
+    "lab": "软件工程系",
+    "tags": [
+      "软件工程",
+      "分布式系统",
+      "云计算"
+    ],
+    "color": "#DBEAFE",
+    "claim": "待认领",
+    "bio": "研究方向为分布式系统与云原生架构，主持多项横向课题，注重工程落地与开源实践，适合想提升系统能力的同学。",
+    "quota": 3,
+    "remaining": 3,
+    "topics": [
+      {
+        "title": "云原生可观测性平台",
+        "description": "指标采集与链路追踪工程实践。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2025",
+        "title": "Observability for Cloud-native Systems",
+        "venue": "ICSE",
+        "note": "CCF-A"
+      }
+    ],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "计算机科学与技术,软件工程",
+      "先修课": "数据结构 操作系统 计算机网络",
+      "每周投入": "≥ 10 小时"
+    },
+    "alumni": "近三年毕业 5 人：1 人读博，4 人进入云计算/基础架构团队",
+    "size": "6",
+    "archived": false
+  },
+  {
+    "id": 4,
+    "name": "赵雪宁",
+    "title": "副教授",
+    "department": "材料科学学院",
+    "lab": "新能源材料系",
+    "tags": [
+      "新能源材料",
+      "储能技术",
+      "固态电池"
+    ],
+    "color": "#FEF3C7",
+    "claim": "已提交纠错",
+    "bio": "聚焦固态锂电池与储能材料研究，与多家新能源企业建立联合实验室，提供丰富的产业实践机会与实验平台培训。",
+    "quota": 2,
+    "remaining": 2,
+    "topics": [
+      {
+        "title": "固态电解质界面稳定性",
+        "description": "界面表征与循环寿命提升。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2026",
+        "title": "Interface Engineering of Solid Electrolytes",
+        "venue": "Advanced Materials",
+        "note": "一区"
+      },
+      {
+        "year": "2025",
+        "title": "Cycle Life Analysis of Solid-state Cells",
+        "venue": "Joule",
+        "note": "一作"
+      }
+    ],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "材料科学与工程,化学,应用物理",
+      "先修课": "材料科学基础 物理化学 电化学测量",
+      "每周投入": "≥ 8 小时"
+    },
+    "alumni": "近三年毕业 7 人：3 人读博，3 人进入新能源企业研发岗，1 人出国深造",
+    "size": "9",
+    "archived": false
+  },
+  {
+    "id": 3,
+    "name": "王建国",
+    "title": "教授",
+    "department": "医学院",
+    "lab": "生物医学工程系",
+    "tags": [
+      "生物信息学",
+      "医学影像",
+      "精准医疗"
+    ],
+    "color": "#EDE9FE",
+    "claim": "已认领",
+    "bio": "长期在生物医学影像与人工智能交叉领域深耕，承担多项国家级重点研发计划，与附属医院有稳定数据合作，论文被引超过 5000 次。",
+    "quota": 2,
+    "remaining": 2,
+    "topics": [
+      {
+        "title": "多模态医学影像分割",
+        "description": "CT/MRI 跨模态配准与病灶分割。"
+      },
+      {
+        "title": "基因组变异与疾病风险预测",
+        "description": "序列比对与统计建模。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2026",
+        "title": "Cross-modality Medical Image Segmentation",
+        "venue": "Medical Image Analysis",
+        "note": "一区"
+      },
+      {
+        "year": "2025",
+        "title": "Genomic Risk Prediction with Deep Models",
+        "venue": "Nature Communications",
+        "note": "共同一作"
+      },
+      {
+        "year": "2024",
+        "title": "Clinical Decision Support Survey",
+        "venue": "JAMIA",
+        "note": "综述"
+      }
+    ],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "生物医学工程,计算机科学与技术,临床医学",
+      "先修课": "线性代数 分子生物学 生物统计学",
+      "每周投入": "≥ 8 小时"
+    },
+    "alumni": "近三年毕业 11 人：5 人赴国内外高校深造，4 人进入医疗器械/药企，2 人进入医院信息中心",
+    "size": "15",
+    "archived": false
+  },
+  {
+    "id": 2,
+    "name": "林书瑶",
+    "title": "副教授",
+    "department": "电子信息学院",
+    "lab": "智能信息工程系",
+    "tags": [
+      "自然语言处理",
+      "大模型",
+      "知识图谱"
+    ],
+    "color": "#DCF3EA",
+    "claim": "已认领",
+    "bio": "专注自然语言处理与知识图谱，主导多个企业级大模型应用项目，与企业合作紧密，注重工程实践能力培养，每周有一次组会与一对一答疑。",
+    "quota": 3,
+    "remaining": 2,
+    "topics": [
+      {
+        "title": "领域大模型微调与评测",
+        "description": "面向垂直领域构建评测集与轻量微调流程。"
+      },
+      {
+        "title": "企业知识图谱构建",
+        "description": "实体抽取、对齐与增量更新。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2026",
+        "title": "Efficient Domain Adaptation of LLMs",
+        "venue": "ACL",
+        "note": "CCF-A"
+      },
+      {
+        "year": "2025",
+        "title": "A Benchmark for Enterprise KG",
+        "venue": "EMNLP",
+        "note": "CCF-B"
+      },
+      {
+        "year": "2024",
+        "title": "Retrieval-augmented Generation in Practice",
+        "venue": "WWW",
+        "note": "一作"
+      }
+    ],
+    "requirements": {
+      "年级": "大三及以上",
+      "专业": "计算机科学与技术,软件工程,电子信息工程",
+      "先修课": "数据结构 概率论 自然语言处理导论",
+      "每周投入": "≥ 12 小时"
+    },
+    "alumni": "近三年毕业 6 人：2 人继续读博，4 人进入互联网企业算法岗",
+    "size": "8",
+    "archived": false
+  },
+  {
+    "id": 1,
+    "name": "陈明远",
+    "title": "教授",
+    "department": "计算机学院",
+    "lab": "人工智能研究所",
+    "tags": [
+      "计算机视觉",
+      "深度学习",
+      "多模态学习"
+    ],
+    "color": "#DBEAFE",
+    "claim": "已认领",
+    "bio": "主要从事计算机视觉与多模态学习研究，近年在视觉大模型方向发表顶会论文 20 余篇，主持国家自然科学基金 2 项。组内氛围开放，鼓励本科生从可复现的小课题起步。",
+    "quota": 2,
+    "remaining": 1,
+    "topics": [
+      {
+        "title": "面向开放场景的视觉目标检测",
+        "description": "研究长尾分布与域偏移下的检测鲁棒性，适合有 CV 基础的同学。"
+      },
+      {
+        "title": "图文对齐与多模态表征",
+        "description": "基于 CLIP 范式改进细粒度图文对齐。"
+      }
+    ],
+    "publications": [
+      {
+        "year": "2026",
+        "title": "Segment Anything in Domain Shift",
+        "venue": "CVPR",
+        "note": "CCF-A"
+      },
+      {
+        "year": "2025",
+        "title": "Fine-grained Vision-Language Alignment",
+        "venue": "ICCV",
+        "note": "CCF-A"
+      },
+      {
+        "year": "2024",
+        "title": "Long-tail Object Detection Revisited",
+        "venue": "TPAMI",
+        "note": "一作"
+      }
+    ],
+    "requirements": {
+      "年级": "大二及以上",
+      "专业": "计算机科学与技术,软件工程,人工智能",
+      "先修课": "线性代数 概率论 机器学习",
+      "每周投入": "≥ 10 小时"
+    },
+    "alumni": "近三年毕业 9 人：4 人赴海外/国内顶尖高校读博，3 人进入头部企业研究院，2 人保研本校",
+    "size": "12",
+    "archived": false
+  }
+]

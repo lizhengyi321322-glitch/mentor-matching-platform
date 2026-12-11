@@ -1,0 +1,4 @@
+{% macro csrf() %}<input type="hidden" name="csrfmiddlewaretoken" value="{{ csrf_token() }}">{% endmacro %}
+{% macro action(url,label,style='primary',confirm='') %}<form method="post" action="{{ url }}" class="inline-form" {% if confirm %}data-confirm="{{ confirm }}"{% endif %}>{{ csrf() }}<button type="submit" class="btn btn-{{ style }} btn-sm">{{ label }}</button></form>{% endmacro %}
+{% macro empty(message='暂无记录') %}<div class="empty-state"><h3>{{ message }}</h3><p>新的记录会显示在这里。</p></div>{% endmacro %}
+{% macro resume(p) %}<div class="resume-boxes">{% for label,key in [('技能与基础','skills'),('项目与经历','projects'),('成果与证明','achievements'),('期待与目标','goal')] %}<div class="resume-box"><h4>{{ label }}</h4><p>{{ p.get(key) or '尚未填写' }}</p></div>{% endfor %}</div>{% endmacro %}

@@ -1,0 +1,96 @@
+{
+  "archived_at": "2026-12-11T15:09:07.737667+08:00",
+  "note": "Historical snapshots; not live service status. Empty logs are preserved.",
+  "files": [
+    {
+      "source": "instance/cloud/cloud-app.log",
+      "archive": "logs/archive/cloud/cloud-app.log",
+      "source_bytes": 0,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/cloud-final-state.json",
+      "archive": "logs/archive/cloud/cloud-final-state.json",
+      "source_bytes": 662,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 659,
+      "sha256": "d7f5a540cba20d533bc35c2a2cc4c24e916ac92acf7861cf884fcb1ef57148f7",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/cloud-status.json",
+      "archive": "logs/archive/cloud/cloud-status.json",
+      "source_bytes": 210,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 210,
+      "sha256": "c7fb875bb90c554bd25d40b91f3940997c608fcecf89672389ae4cb00509f7d4",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/cloud-tunnel.log",
+      "archive": "logs/archive/cloud/cloud-tunnel.log",
+      "source_bytes": 16,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 16,
+      "sha256": "704274d7db1dbd58c7395030fb677d889bf8dac62474ad010ac0ac3e22803885",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/public-browsing-verification.json",
+      "archive": "logs/archive/cloud/public-browsing-verification.json",
+      "source_bytes": 370,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 370,
+      "sha256": "99e384c53ad67f57d329c3cc65081b9bc55815591c91d103dc86062d024a2cfe",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/public-http-verification.json",
+      "archive": "logs/archive/cloud/public-http-verification.json",
+      "source_bytes": 313,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 313,
+      "sha256": "c4ce4fce16ce7a7f1453744a3fe8482d8ffd4dfbd5960ab684fb8c59524c4fd0",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/public-update.log",
+      "archive": "logs/archive/cloud/public-update.log",
+      "source_bytes": 263,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 263,
+      "sha256": "b973446991b0c043e57d1f75a557cea2f6b295d6f97029bd23c8e49934b59cc4",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/task-state.json",
+      "archive": "logs/archive/cloud/task-state.json",
+      "source_bytes": 1804,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 1801,
+      "sha256": "22fd9b360ae7e18f313c1fed8ccb3b66fdb06dff800fe3882f001cdb871fc740",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud/tunnel-status.json",
+      "archive": "logs/archive/cloud/tunnel-status.json",
+      "source_bytes": 92,
+      "source_encoding": "utf-8-sig",
+      "archived_bytes": 92,
+      "sha256": "1a6e6410f107d82c8b032df32523818335271c5aa5f870530898ef75439e3f7c",
+      "redactions": 0
+    },
+    {
+      "source": "instance/cloud-deploy.log",
+      "archive": "logs/archive/cloud-deploy.log",
+      "source_bytes": 520,
+      "source_encoding": "utf-16",
+      "archived_bytes": 289,
+      "sha256": "18b55e4a5031201560b7427140efe475a234784419446b837c7936fed9e5d2e8",
+      "redactions": 0
+    }
+  ]
+}

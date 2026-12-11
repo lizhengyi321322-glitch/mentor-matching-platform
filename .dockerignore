@@ -1,0 +1,12 @@
+*
+!requirements.txt
+!app.py
+!demo_access.py
+!serve.py
+!seed.json
+!templates/
+!templates/**
+!static/
+!static/**
+!scripts/
+!scripts/backup_demo.py

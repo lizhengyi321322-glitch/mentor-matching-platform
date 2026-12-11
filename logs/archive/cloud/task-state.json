@@ -1,0 +1,47 @@
+{
+    "LastTaskResult":  267009,
+    "Connections":  [
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  5,
+                            "OwningProcess":  5808
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  11,
+                            "OwningProcess":  0
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  11,
+                            "OwningProcess":  0
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  5,
+                            "OwningProcess":  5808
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  11,
+                            "OwningProcess":  0
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  5,
+                            "OwningProcess":  5808
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  11,
+                            "OwningProcess":  0
+                        },
+                        {
+                            "LocalAddress":  "127.0.0.1",
+                            "State":  2,
+                            "OwningProcess":  5808
+                        }
+                    ],
+    "Principal":  "LOCAL SERVICE",
+    "State":  "Running"
+}

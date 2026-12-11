@@ -1,0 +1,56 @@
+Command: python -m unittest discover -s tests -p "test_*.py" -v
+Captured at: 2026-12-11T15:09:04.303036+08:00
+
+test_demo_passwords_are_random_and_gate_headers_are_private (test_private_demo.PrivateDemoTests.test_demo_passwords_are_random_and_gate_headers_are_private) ... ok
+test_expiry_and_rotated_code_invalidate_existing_grants (test_private_demo.PrivateDemoTests.test_expiry_and_rotated_code_invalidate_existing_grants) ... ok
+test_gate_csrf_rate_limit_and_forwarded_headers (test_private_demo.PrivateDemoTests.test_gate_csrf_rate_limit_and_forwarded_headers) ... ok
+test_gate_protects_pages_and_direct_form_posts (test_private_demo.PrivateDemoTests.test_gate_protects_pages_and_direct_form_posts) ... ok
+test_online_backup_is_consistent_and_retains_latest_seven (test_private_demo.PrivateDemoTests.test_online_backup_is_consistent_and_retains_latest_seven) ... 备份完成：yanlu-20261211T070845427089Z.sqlite3
+备份完成：yanlu-20261211T070845439168Z.sqlite3
+备份完成：yanlu-20261211T070845445207Z.sqlite3
+备份完成：yanlu-20261211T070845456600Z.sqlite3
+备份完成：yanlu-20261211T070845462537Z.sqlite3
+备份完成：yanlu-20261211T070845473324Z.sqlite3
+备份完成：yanlu-20261211T070845479200Z.sqlite3
+备份完成：yanlu-20261211T070845489643Z.sqlite3
+ok
+test_owner_can_use_admin_and_gate_exit_revokes_access (test_private_demo.PrivateDemoTests.test_owner_can_use_admin_and_gate_exit_revokes_access) ... ok
+test_secure_cookie_on_https (test_private_demo.PrivateDemoTests.test_secure_cookie_on_https) ... ok
+test_unauthorized_background_request_does_not_erase_gate_form_token (test_private_demo.PrivateDemoTests.test_unauthorized_background_request_does_not_erase_gate_form_token) ... ok
+test_visitor_can_switch_student_teacher_but_not_admin (test_private_demo.PrivateDemoTests.test_visitor_can_switch_student_teacher_but_not_admin) ... ok
+test_account_guessing_is_limited (test_public_browsing.PublicBrowsingTests.test_account_guessing_is_limited) ... ok
+test_admin_requires_owner_code_even_after_student_login (test_public_browsing.PublicBrowsingTests.test_admin_requires_owner_code_even_after_student_login) ... ok
+test_anonymous_browsing_search_and_details_are_public (test_public_browsing.PublicBrowsingTests.test_anonymous_browsing_search_and_details_are_public) ... ok
+test_anonymous_reading_and_posting_private_data_require_login (test_public_browsing.PublicBrowsingTests.test_anonymous_reading_and_posting_private_data_require_login) ... ok
+test_old_sessions_and_expired_owner_cannot_keep_operating (test_public_browsing.PublicBrowsingTests.test_old_sessions_and_expired_owner_cannot_keep_operating) ... ok
+test_password_login_preserves_role_permissions_and_logout (test_public_browsing.PublicBrowsingTests.test_password_login_preserves_role_permissions_and_logout) ... ok
+test_provisioning_is_repeatable_and_keeps_existing_records (test_public_browsing.PublicBrowsingTests.test_provisioning_is_repeatable_and_keeps_existing_records) ... ok
+test_public_login_has_no_passwordless_identity_switch (test_public_browsing.PublicBrowsingTests.test_public_login_has_no_passwordless_identity_switch) ... ok
+test_chinese_startup_messages_are_parsed_as_echo_commands (test_windows_launcher.WindowsLauncherTests.test_chinese_startup_messages_are_parsed_as_echo_commands) ... ok
+test_windows_batch_files_use_crlf_and_keep_final_window_open (test_windows_launcher.WindowsLauncherTests.test_windows_batch_files_use_crlf_and_keep_final_window_open) ... ok
+test_claim_and_correction_require_admin_approval (test_workflows.WorkflowTests.test_claim_and_correction_require_admin_approval) ... ok
+test_csrf_open_redirect_and_demo_switch (test_workflows.WorkflowTests.test_csrf_open_redirect_and_demo_switch) ... ok
+test_every_role_renders_and_permissions_are_enforced (test_workflows.WorkflowTests.test_every_role_renders_and_permissions_are_enforced) ... ok
+test_expired_invitation_can_be_sent_again (test_workflows.WorkflowTests.test_expired_invitation_can_be_sent_again) ... ok
+test_frozen_and_archived_batches_are_enforced_on_server (test_workflows.WorkflowTests.test_frozen_and_archived_batches_are_enforced_on_server) ... ok
+test_full_match_flow_and_last_seat_cannot_be_double_booked (test_workflows.WorkflowTests.test_full_match_flow_and_last_seat_cannot_be_double_booked) ... ok
+test_group_records_are_private_and_release_returns_a_seat (test_workflows.WorkflowTests.test_group_records_are_private_and_release_returns_a_seat) ... ok
+test_reset_link_is_local_expiring_and_single_use (test_workflows.WorkflowTests.test_reset_link_is_local_expiring_and_single_use) ... ok
+test_signup_apply_reorder_withdraw_and_duplicate_limit (test_workflows.WorkflowTests.test_signup_apply_reorder_withdraw_and_duplicate_limit) ... ok
+test_xlsx_import_is_atomic_and_export_is_readable (test_workflows.WorkflowTests.test_xlsx_import_is_atomic_and_export_is_readable) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 22.190s
+
+OK
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+Existing synthetic demo login credentials verified.
+Synthetic student/teacher login credentials saved privately; no passwords printed.
+
+Exit code: 0

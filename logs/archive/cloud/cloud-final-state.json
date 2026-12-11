@@ -1,0 +1,12 @@
+{
+    "DataAcl":  "NT AUTHORITY\\LOCAL SERVICE Allow  Modify, Synchronize\nNT AUTHORITY\\LOCAL SERVICE Allow  ReadAndExecute, Synchronize\nBUILTIN\\Administrators Allow  FullControl\nNT AUTHORITY\\SYSTEM Allow  FullControl",
+    "Principal":  "LOCAL SERVICE",
+    "AppAcl":  "NT AUTHORITY\\SYSTEM Allow  FullControl\nNT AUTHORITY\\LOCAL SERVICE Allow  ReadAndExecute, Synchronize\nBUILTIN\\Administrators Allow  FullControl",
+    "Backups":  [
+                    {
+                        "Name":  "yanlu-20261211T055142885083Z.sqlite3",
+                        "Length":  98304
+                    }
+                ],
+    "State":  "Running"
+}

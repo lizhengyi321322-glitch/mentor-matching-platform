@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title|default('导师主页') }} · 研路</title>
+  <link rel="stylesheet" href="/static/css/style.css"><link rel="stylesheet" href="/static/css/local.css">
+</head>
+<body>
+{% if demo %}<div class="demo-banner"><span class="db-tag">{{ '公开演示' if public_browsing else ('受邀演示' if restricted_demo else '演示模式') }}</span><span>{{ user.name if user else '未登录' }}</span><a href="/accounts/login/">{{ '登录 / 切换账号' if public_browsing else '切换账号' }}</a>{% if restricted_demo %}<span>虚构资料 · 体验记录共享</span>{% if not public_browsing or demo_owner %}<form method="post" action="/demo/access/exit/"><input type="hidden" name="csrfmiddlewaretoken" value="{{ csrf_token() }}"><button class="access-exit">{{ '退出管理' if public_browsing else '退出访问' }}</button></form>{% endif %}{% endif %}</div>{% endif %}
+<nav class="navbar"><div class="nav-inner">
+  <a href="/" class="brand"><span class="brand-icon"><svg width="24" height="24" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="7" fill="#0071e3"/><path d="M14 7L20 11V19L14 23L8 19V11L14 7Z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 11L14 15L20 11M14 15V23" stroke="white" stroke-width="1.6"/></svg></span><span class="brand-name">研路</span></a>
+  <div class="nav-links">
+    <a href="/mentors/" class="{{ 'active' if request.path in ['/', '/mentors/'] }}">导师主页</a>
+    {% if user %}
+      {% if user.role == 'student' %}<a href="/student/applications/">我的志愿</a><a href="/student/invitations/">我的邀约</a><a href="/student/profile/">我的简历</a><a href="/group/">进组之后</a>
+      {% elif user.role == 'teacher' %}<a href="/teacher/">导师工作台</a><a href="/group/">进组之后</a>
+      {% else %}<a href="/manage/">管理看板</a>{% endif %}
+    {% endif %}
+  </div>
+  <div class="nav-right">
+    {% if user %}<a href="/notifications/" class="notification-link">消息{% if unread %}<span class="notif-dot">{{ unread }}</span>{% endif %}</a><span class="user-chip">{{ user.name }}</span>
+    <form method="post" action="/accounts/logout/"><input type="hidden" name="csrfmiddlewaretoken" value="{{ csrf_token() }}"><button class="btn btn-outline btn-sm">退出</button></form>
+    {% else %}<a href="/accounts/login/" class="btn btn-outline btn-sm">{{ '选择演示角色' if restricted_demo and not public_browsing else '登录' }}</a>{% if not restricted_demo %}<a href="/accounts/register/" class="btn btn-primary btn-sm">学生注册</a>{% endif %}{% endif %}
+  </div>
+</div></nav>
+{% if batch != 'open' %}<div class="global-batch-banner">本届{{ status_label(batch) }} · 撮合记录只读{% if batch == 'frozen' %}，进组后的任务与周报仍可继续{% endif %}</div>{% endif %}
+{% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<div class="messages">{% for category,message in messages %}<div class="alert alert-{{ category }}">{{ message }}</div>{% endfor %}</div>{% endif %}{% endwith %}
+{% if reset_link %}<div class="sticky-notes"><div class="sticky-note"><b>本地演示重置链接（20 分钟有效）：</b> <a href="{{ reset_link }}">设置新密码 →</a></div></div>{% endif %}
+<main>{% block content %}{% endblock %}</main>
+<footer class="footer"><p>研路 · 学院试点原型</p><p class="footer-sub">管理员 Excel 打底 · 导师认领纠错 · 批次撮合 · 可解释匹配 · 进组之后 | 仅供校内试点演示</p></footer>
+<nav class="mobile-tabbar"><a href="/mentors/" class="{{ 'active' if request.path in ['/', '/mentors/'] }}">导师</a>{% if user %}<a href="/dashboard/">{{ '工作台' if user.role != 'student' else '志愿' }}</a>{% if user.role in ['student','teacher'] %}<a href="/group/">进组之后</a>{% endif %}<a href="/notifications/">消息{{ ' · ' ~ unread if unread else '' }}</a><a href="/accounts/login/">切换账号</a>{% else %}<a href="/accounts/login/" class="{{ 'active' if request.path == '/accounts/login/' }}">登录</a>{% endif %}</nav>
+<script src="/static/js/main.js"></script>
+</body></html>

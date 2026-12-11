@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 · 研路</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  
+  <div class="demo-banner">
+    <span class="db-tag">演示模式</span>
+    <span>未登录</span>
+    <a href="/accounts/login/">切换账号</a>
+  </div>
+  
+
+  <!-- 顶部导航 -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="7" fill="#0071e3"/>
+            <path d="M14 7L20 11V19L14 23L8 19V11L14 7Z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M8 11L14 15L20 11M14 15V23" stroke="white" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">研路</span>
+      </a>
+
+      <div class="nav-links">
+        
+        <a href="/" class="">导师主页</a>
+        
+      </div>
+
+      <div class="nav-right">
+        
+          <a href="/accounts/login/" class="btn btn-outline btn-sm">登录</a>
+          <a href="/accounts/register/" class="btn btn-primary btn-sm">学生注册</a>
+        
+      </div>
+    </div>
+  </nav>
+
+  
+
+  
+
+  <!-- 消息提示 -->
+  
+
+  
+  
+
+  <main>
+    
+<div class="auth-wrap with-demo">
+  <div class="auth-card">
+    <h1>登录研路</h1>
+    <p class="subtitle">学院试点 · 师生双向选择</p>
+    <form method="post">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <div class="form-group">
+        <label for="username">用户名 / 学号</label>
+        <input type="text" id="username" name="username" class="form-control" placeholder="请输入用户名或学号" required autofocus>
+      </div>
+      <div class="form-group">
+        <label for="password">密码</label>
+        <input type="password" id="password" name="password" class="form-control" placeholder="请输入密码" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">登录</button>
+    </form>
+    <div class="auth-footer">
+      <a href="/accounts/forgot/">忘记密码？</a>
+      &nbsp;·&nbsp; 还没有账号？<a href="/accounts/register/">学生注册 →</a>
+    </div>
+  </div>
+
+  
+  <div class="demo-accounts">
+    <div class="da-title">演示账号 · 点击直接进入</div>
+    <p class="da-note">演示模式专用入口，免密登录；正式部署关闭后此处不再出现。</p>
+
+    
+    <form method="post" action="/accounts/demo-login/">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <input type="hidden" name="user_id" value="1">
+      <button type="submit" class="da-row">
+        <span class="da-role">管理员</span>
+        <span class="da-code">admin</span>
+        <span class="da-desc">本届看板 · 导入 · 批次开关</span>
+      </button>
+    </form>
+    
+
+    
+    <form method="post" action="/accounts/demo-login/">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <input type="hidden" name="user_id" value="2">
+      <button type="submit" class="da-row">
+        <span class="da-role">导师</span>
+        <span class="da-code">陈明远</span>
+        <span class="da-desc">已认领 · 发布意向 · 邀约学生</span>
+      </button>
+    </form>
+    
+
+    
+    <form method="post" action="/accounts/demo-login/">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <input type="hidden" name="user_id" value="8">
+      <button type="submit" class="da-row">
+        <span class="da-role">导师</span>
+        <span class="da-code">周慕白</span>
+        <span class="da-desc">尚未认领 · 演示认领流程</span>
+      </button>
+    </form>
+    
+
+    
+    <form method="post" action="/accounts/demo-login/">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <input type="hidden" name="user_id" value="20">
+      <button type="submit" class="da-row">
+        <span class="da-role">学生</span>
+        <span class="da-code">蒋一诺</span>
+        <span class="da-desc">有待确认邀约 · 演示确认进组</span>
+      </button>
+    </form>
+    
+
+    
+    <form method="post" action="/accounts/demo-login/">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <input type="hidden" name="user_id" value="9">
+      <button type="submit" class="da-row">
+        <span class="da-role">学生</span>
+        <span class="da-code">李明</span>
+        <span class="da-desc">已确认进组 · 演示进组之后</span>
+      </button>
+    </form>
+    
+
+    
+    <form method="post" action="/accounts/demo-login/">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <input type="hidden" name="user_id" value="17">
+      <button type="submit" class="da-row">
+        <span class="da-role">学生</span>
+        <span class="da-code">吴桐</span>
+        <span class="da-desc">有多个待审志愿 · 演示顺位与调剂</span>
+      </button>
+    </form>
+    
+  </div>
+  
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <p>研路 · 学院试点原型</p>
+    <p class="footer-sub">管理员 Excel 打底 · 导师认领纠错 · 批次撮合 · 可解释匹配 · 进组之后 | 仅供校内试点演示</p>
+  </footer>
+
+  
+  <nav class="mobile-tabbar">
+    
+      <a href="/mentors/" class="">导师</a>
+      <a href="/accounts/login/" class="active">登录</a>
+    
+  </nav>
+
+  <script src="/static/js/main.js"></script>
+  
+</body>
+</html>

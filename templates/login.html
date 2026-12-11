@@ -1,0 +1,88 @@
+{% extends "base.html" %}{% block content %}
+<div class="auth-wrap {{ 'with-demo' if demo and not public_browsing }}">
+<div class="auth-card">
+<h1>登录研路</h1>
+<p class="subtitle">学院试点 · 师生双向选择</p>
+{% if restricted_demo and not public_browsing %}<p class="muted">访问口令已验证。请选择演示角色，体验学生申请与导师邀约流程。</p><p class="auth-note">{{ '负责人可体验管理员、导师和学生三种角色。' if demo_owner else '受邀访客可体验导师和学生角色。管理员由演示负责人操作。' }}</p>{% else %}
+<form method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<div class="form-group">
+<label for="username">用户名 / 学号</label>
+<input autofocus="" class="form-control" id="username" name="username" placeholder="请输入用户名或学号" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="password">密码</label>
+<input class="form-control" id="password" name="password" placeholder="请输入密码" required="" type="password"/>
+</div>
+<button class="btn btn-primary btn-block" type="submit">登录</button>
+</form>
+<div class="auth-footer">
+{% if public_browsing %}<p>使用负责人提供的学生或导师账号登录。</p><a href="/">返回导师列表</a> · <a href="/demo/access/">管理员入口</a>{% else %}
+<a href="/accounts/forgot/">忘记密码？</a>
+       ·  还没有账号？<a href="/accounts/register/">学生注册 →</a>
+{% endif %}
+</div>
+{% endif %}
+</div>
+{% if demo and not public_browsing %}<div class="demo-accounts">
+<div class="da-title">演示账号 · 点击直接进入</div>
+<p class="da-note">{{ '受邀演示专用角色，使用共享的虚构资料。请勿填写真实个人信息。' if restricted_demo else '本地演示账号，免密切换角色；全部操作仅保存到本机数据库。' }}</p>
+{% if not restricted_demo or demo_owner %}
+<form action="/accounts/demo-login/" method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<input name="user_id" type="hidden" value="1"/>
+<button class="da-row" type="submit">
+<span class="da-role">管理员</span>
+<span class="da-code">admin</span>
+<span class="da-desc">本届看板 · 导入 · 批次开关</span>
+</button>
+</form>
+{% endif %}
+<form action="/accounts/demo-login/" method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<input name="user_id" type="hidden" value="2"/>
+<button class="da-row" type="submit">
+<span class="da-role">导师</span>
+<span class="da-code">陈明远</span>
+<span class="da-desc">已认领 · 发布意向 · 邀约学生</span>
+</button>
+</form>
+<form action="/accounts/demo-login/" method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<input name="user_id" type="hidden" value="8"/>
+<button class="da-row" type="submit">
+<span class="da-role">导师</span>
+<span class="da-code">周慕白</span>
+<span class="da-desc">尚未认领 · 演示认领流程</span>
+</button>
+</form>
+<form action="/accounts/demo-login/" method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<input name="user_id" type="hidden" value="20"/>
+<button class="da-row" type="submit">
+<span class="da-role">学生</span>
+<span class="da-code">蒋一诺</span>
+<span class="da-desc">有待确认邀约 · 演示确认进组</span>
+</button>
+</form>
+<form action="/accounts/demo-login/" method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<input name="user_id" type="hidden" value="9"/>
+<button class="da-row" type="submit">
+<span class="da-role">学生</span>
+<span class="da-code">李明</span>
+<span class="da-desc">已确认进组 · 演示进组之后</span>
+</button>
+</form>
+<form action="/accounts/demo-login/" method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<input name="user_id" type="hidden" value="17"/>
+<button class="da-row" type="submit">
+<span class="da-role">学生</span>
+<span class="da-code">吴桐</span>
+<span class="da-desc">有多个待审志愿 · 演示顺位与调剂</span>
+</button>
+</form>
+</div>{% endif %}
+</div>
+{% endblock %}

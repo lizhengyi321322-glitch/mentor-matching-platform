@@ -1,0 +1,13 @@
+{
+  "anonymous_blocked": true,
+  "visitor_gate": true,
+  "admin_hidden": true,
+  "visitor_admin_blocked": true,
+  "teacher_login": true,
+  "teacher_workspace": true,
+  "owner_gate": true,
+  "admin_login": true,
+  "admin_workspace": true,
+  "secure_cookie": true,
+  "works_after_rdp_disconnect": true
+}

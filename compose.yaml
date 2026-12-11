@@ -1,0 +1,72 @@
+name: yanlu-demo
+services:
+  app:
+    build: .
+    image: yanlu-demo:local
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3000"
+      YANLU_RESTRICTED_DEMO: "1"
+      YANLU_DEMO: "1"
+      YANLU_HTTPS: "1"
+      YANLU_TRUST_PROXY: "1"
+      YANLU_INSTANCE_PATH: /data
+      YANLU_DATABASE: /data/yanlu.sqlite3
+    volumes:
+      - demo_data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/health',timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+  web:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DEMO_DOMAIN: ${DEMO_DOMAIN:?请先运行 scripts/configure_demo.py 并配置域名}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+  backup:
+    image: yanlu-demo:local
+    restart: unless-stopped
+    environment:
+      YANLU_DATABASE: /data/yanlu.sqlite3
+      YANLU_BACKUP_DIR: /backups
+    command: ["python", "scripts/backup_demo.py", "--loop"]
+    volumes:
+      - demo_data:/data:ro
+      - demo_backups:/backups
+    depends_on:
+      app:
+        condition: service_healthy
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+volumes:
+  demo_data:
+  demo_backups:
+  caddy_data:
+  caddy_config:

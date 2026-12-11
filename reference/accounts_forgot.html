@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>找回密码 · 研路</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  
+  <div class="demo-banner">
+    <span class="db-tag">演示模式</span>
+    <span>未登录</span>
+    <a href="/accounts/login/">切换账号</a>
+  </div>
+  
+
+  <!-- 顶部导航 -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="7" fill="#0071e3"/>
+            <path d="M14 7L20 11V19L14 23L8 19V11L14 7Z" stroke="white" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M8 11L14 15L20 11M14 15V23" stroke="white" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">研路</span>
+      </a>
+
+      <div class="nav-links">
+        
+        <a href="/" class="">导师主页</a>
+        
+      </div>
+
+      <div class="nav-right">
+        
+          <a href="/accounts/login/" class="btn btn-outline btn-sm">登录</a>
+          <a href="/accounts/register/" class="btn btn-primary btn-sm">学生注册</a>
+        
+      </div>
+    </div>
+  </nav>
+
+  
+
+  
+
+  <!-- 消息提示 -->
+  
+
+  
+  
+
+  <main>
+    
+<div class="auth-wrap">
+  <div class="auth-card">
+    <h1>找回密码</h1>
+    <p class="subtitle">输入注册时填写的邮箱，我们会发一条一次性重置链接</p>
+    <form method="post">
+      <input type="hidden" name="csrfmiddlewaretoken" value="REFERENCE_TOKEN_REMOVED">
+      <div class="form-group">
+        <label for="email">邮箱</label>
+        <input type="email" id="email" name="email" class="form-control"
+               placeholder="如：liming@example.edu.cn" required autofocus>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">发送重置链接</button>
+    </form>
+    <div class="auth-footer">
+      想起来了？<a href="/accounts/login/">去登录 →</a>
+    </div>
+    <p class="auth-note">
+      链接 30 分钟内有效、仅可使用一次。
+      为保护账号隐私，无论该邮箱是否注册，这里都会给出相同的提示。
+    </p>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <p>研路 · 学院试点原型</p>
+    <p class="footer-sub">管理员 Excel 打底 · 导师认领纠错 · 批次撮合 · 可解释匹配 · 进组之后 | 仅供校内试点演示</p>
+  </footer>
+
+  
+  <nav class="mobile-tabbar">
+    
+      <a href="/mentors/" class="">导师</a>
+      <a href="/accounts/login/" class="">登录</a>
+    
+  </nav>
+
+  <script src="/static/js/main.js"></script>
+  
+</body>
+</html>

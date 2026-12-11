@@ -1,0 +1,45 @@
+{% extends "base.html" %}{% block content %}
+<div class="auth-wrap">
+<div class="auth-card">
+<h1>学生注册</h1>
+<p class="subtitle">导师与管理员账号由学院统一导入，此处仅开放学生注册</p>
+<form method="post">
+<input name="csrfmiddlewaretoken" type="hidden" value="{{ csrf_token() }}"/>
+<div class="form-group">
+<label for="id_username">学号（登录用户名）</label>
+<input aria-describedby="id_username_helptext" autofocus="" class="form-control" id="id_username" maxlength="150" name="username" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="id_real_name">姓名</label>
+<input class="form-control" id="id_real_name" maxlength="50" name="real_name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="id_email">邮箱</label>
+<input class="form-control" id="id_email" maxlength="320" name="email" required="" type="email"/>
+</div>
+<div class="form-group">
+<label for="id_grade">年级</label>
+<input class="form-control" id="id_grade" maxlength="20" name="grade" type="text"/>
+</div>
+<div class="form-group">
+<label for="id_major">专业</label>
+<input class="form-control" id="id_major" maxlength="100" name="major" type="text"/>
+</div>
+<div class="form-group">
+<label for="id_research_interests">研究兴趣</label>
+<input class="form-control" id="id_research_interests" maxlength="500" name="research_interests" placeholder="如：计算机视觉,深度学习" type="text"/>
+</div>
+<div class="form-group">
+<label for="id_password1">密码</label>
+<input aria-describedby="id_password1_helptext" autocomplete="new-password" class="form-control" id="id_password1" name="password1" required="" type="password"/>
+</div>
+<div class="form-group">
+<label for="id_password2">密码确认</label>
+<input aria-describedby="id_password2_helptext" autocomplete="new-password" class="form-control" id="id_password2" name="password2" required="" type="password"/>
+</div>
+<button class="btn btn-primary btn-block" type="submit">注册</button>
+</form>
+<div class="auth-footer">已有账号？<a href="/accounts/login/">去登录 →</a></div>
+</div>
+</div>
+{% endblock %}
